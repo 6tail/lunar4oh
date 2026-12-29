@@ -35,3 +35,9 @@
 4. 修复：Solar.fromJulianDay小时进位时日期计算错误的问题。
 5. 修复：冬至后LunarTime.getNineStar顺逆错误。
 6. 优化：补充神煞翻译：三丧、鬼哭、大退、四离。
+
+## [1.8.8] - 2026-12-29
+1. 修复：SolarMonth.getWeeks月末跨月周归属错误的问题。
+2. 修复：SolarWeek.getIndex在1582年10月周序号计算错误的问题。
+3. 修复：SolarWeek.next按月推移时月末计算错误的问题。
+4. 修复：Solar.fromBaZi遗漏下一节令当天交节前时辰的问题。
